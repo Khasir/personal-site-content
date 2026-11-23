@@ -2,14 +2,14 @@
 title: Shasha Nakhai has picked a side
 subtitle: "Civic Tech Interviews #2"
 link_preview: You might know Shasha for directing Scarborough—we talked about her filmography as well as the connection between civic tech and cinematography on a mild autumn day at Grange Park.
-post_date: 1970-01-01
+post_date: 2026-11-23
 modified_date:
 tags:
   - civic-tech
   - film
   - activism
 comments: true
-hidden: true
+hidden: false
 ---
 You might know Shasha Nakhai for *[Scarborough](https://www.imdb.com/title/tt12890988/)* and *[The Sandbox](https://www.imdb.com/title/tt27557529/)*, her most recent film. We talked about her filmography as well as the connection between civic tech and cinematography on a mild autumn day at Grange Park.
 
@@ -141,7 +141,7 @@ Yeah. Now's not really the time—I mean, we can ponder these big philosophical 
 **Shasha:**  
 I think there has been a siloing in the past. That is what I’m trying to do too with Film Club, is have more of an overlap. I’m seeing a growing number of people tackling tech stories. Before, it was just one or two people you could name who specialize in those spheres, but I think filmmakers are realizing that to tell a story about the world we live in today is to tell a tech story.
 
-For example, Javier, Hannah and Mark, who are working on a facial recognition project, are recognizing their knowledge gaps as filmmakers. So they're trying to partner with people who have deeper expertise or who can help guide them. So yeah, I'm seeing the overlap growing. I think it's very important.
+For example, Javier, Hannah and Mark, who are working on a facial recognition project,[^2] are recognizing their knowledge gaps as filmmakers. So they're trying to partner with people who have deeper expertise or who can help guide them. So yeah, I'm seeing the overlap growing. I think it's very important.
 
 **Khasir:**  
 Why do you think now is the time that people have decided to try to bridge the gap as opposed to five years ago? 
@@ -210,3 +210,5 @@ For me, it's a place to find community. Find like-minded people interested in th
 {% endfloating %}
 
 [^1]: Subscribe to the [TfD Luma](https://luma.com/techfordemocracy) to keep track of future Film Clubs!
+
+[^2]: To be announced...
