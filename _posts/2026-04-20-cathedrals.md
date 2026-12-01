@@ -2,7 +2,7 @@
 title: Cathedrals, Parlours and Mansions
 subtitle: Understanding the philosophies of different projects at Civic Tech Toronto. But mostly cathedrals.
 post_date: 2026-04-20
-modified_date:
+modified_date: 2026-12-01
 tags:
   - reflections
   - civic-tech
@@ -132,6 +132,7 @@ I haven’t spoken about other philosophies (e.g., government institutions) or h
 - [Organizing for Civic Tech](https://docs.google.com/presentation/d/1vhZub7vI9BPBqrSgighLvyofWG6eexpF/edit?usp=sharing&ouid=111470149770930773202&rtpof=true&sd=true) by Ilya Kreynin & patcon
 - [Political Action](https://www.nyrb.com/products/political-action) by Michael Walzer
 - [Rework](https://www.penguinrandomhouse.ca/books/56502/rework-by-jason-fried-and-david-heinemeier-hansson/9780307463746) by Jason Fried and David H. Hansson
+- [Sense of Community: What's the missing piece?](https://www.caseywatts.com/blog/sense-of-community/) by Casey Watts
 - [The Tyranny of Structurelessness](https://www.jofreeman.com/joreen/tyranny.htm) by Jo Freeman
 - [Working Collectively](https://www.citizenshandbook.org/working_collectively.pdf) by the Women’s Self-Help Network
 
