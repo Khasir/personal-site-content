@@ -38,7 +38,7 @@ Toggle body
 {% endgallery %}
 
 >>>> Floating notes <<<<
-{% floating title="This is the note title" text="This is the note body" %}
+{% floating title="This is the note title" text="This is the note body" anchor="top" %}
 Paragraph text
 {% endfloating %}
 
