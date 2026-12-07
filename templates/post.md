@@ -9,6 +9,8 @@ audio_file:
 audio_description:
 comments: true
 hidden: false
+previous_page:
+next_page:
 comment_hints:
 ---
 <!-- 
