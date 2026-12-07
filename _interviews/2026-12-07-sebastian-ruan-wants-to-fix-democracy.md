@@ -9,7 +9,7 @@ tags:
   - democracy
   - government
 comments: true
-hidden: true
+hidden: false
 audio_file:
 audio_description:
 previous_page: /interviews/shasha-nakhai-picked-a-side/
