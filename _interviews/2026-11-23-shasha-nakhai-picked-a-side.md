@@ -10,6 +10,7 @@ tags:
   - activism
 comments: true
 hidden: false
+previous_page: /interviews/gabe-sawhney/
 ---
 You might know Shasha Nakhai for *[Scarborough](https://www.imdb.com/title/tt12890988/)* and *[The Sandbox](https://www.imdb.com/title/tt27557529/)*, her most recent film. We talked about her filmography as well as the connection between civic tech and cinematography on a mild autumn day at Grange Park.
 
