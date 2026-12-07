@@ -2,7 +2,7 @@
 title: Sebastian Ruan simply wants to fix democracy
 subtitle: "Civic Tech Interviews #3"
 link_preview: Seb was the first I approached for this interview series, and we chatted about how he wants to improve civic services and democracy more broadly.
-post_date: 1970-01-01
+post_date: 2026-12-07
 modified_date:
 tags:
   - civic-tech
@@ -12,6 +12,7 @@ comments: true
 hidden: true
 audio_file:
 audio_description:
+previous_page: /interviews/shasha-nakhai-picked-a-side/
 ---
 Seb is a good friend and fellow regular at [Civic Tech Toronto](https://civictech.ca/). I owe him a lot for referring me to my last job at the quantum lab. He was the first I approached for this interview series.
 
@@ -134,7 +135,7 @@ It's obvious because the algorithm that they use is specifically designed to enr
 {% floating title="**work life**" %}
 
 **Khasir:**  
-Switching topics a bit, I recently switched jobs. Before that, I was working at the Quantum Photonics Lab, which you referred me to. I was wondering how you ended up working at such a place in the first place? ‘Cause you’ve mentioned to me that you were referred there by someone else.
+Switching topics a bit, I recently switched jobs. Before that, I was working at the [Quantum Photonics Lab](https://uwaterloo.ca/institute-for-quantum-computing/research/groups/quantum-photonics-lab), which you referred me to. I was wondering how you ended up working at such a place in the first place? ‘Cause you’ve mentioned to me that you were referred there by someone else.
 
 How did you get in a position to be working there, at the Quantum Photonics Lab? You have a degree in physics, right?
 
@@ -218,7 +219,7 @@ I'm not saying totally get rid of them. I'm just saying we should be hiring peop
 \[*laughs*] No.
 
 **Seb:**  
-No, that was, “let's just cut everything,” which backfired on them because they had to rehire everybody that they fired for more money. If anything, now it costs the government money to do all those cuts, which then ended up in more bloat.
+No, that was, “let's just cut everything,” which backfired on them because [they had to rehire everybody](https://apnews.com/article/doge-musk-trump-gsa-fired-employees-ce18553b281fbf5816ec2fd491d79b78) that they fired for more money. If anything, now it costs the government money to do all those cuts, which then ended up in more bloat.
 
 {% endfloating %}
 {% floating title="**the meaning of civic tech toronto**" %}
