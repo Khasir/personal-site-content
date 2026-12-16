@@ -141,7 +141,7 @@ The whole idea started differently, but it has led us, the group, working on thi
 
 Right now, we have a very long version of this list that was created through a few rounds of feedback, AI-assisted. We're thinking about turning it into something more accessible. That was the original idea, to make it accessible, to maybe even make it into something more gamified. We're going to talk about this later today. \[*laughs*]
 
-The idea is to empower. I think about it more from the perspective of, for instance, how unions are trying to make employees aware of their rights. I'm thinking about it this way for privacy. Making people understand that they can fight for their rights and that they have them. Even though there’s still not much enforcement in Canada. The rights are there, it's written there, the institution is here still.
+The idea is to empower. I think about it more from the perspective of, for instance, how unions are trying to make employees aware of their rights. I'm thinking about it this way for privacy. Making people understand that they can fight for their rights and that they have them. Even though there’s still not much enforcement in Canada. The rights are there, it's written there, the institution is here still.[^3]
 
 **Khasir:**  
 What do you hope the impact would be of this checklist?
@@ -229,9 +229,11 @@ I'm reading another book now. I'd been reading that for too long. I was thinking
 Alright, last question. This is a question that I've been asking everyone that I'm interviewing: what does Civic Tech Toronto mean to you?
 
 **Jitka:**  
-It's a community of very welcoming people of diverse experiences and interests that, in most cases, really have civics in its core. To me, it provides safety with regularity. You can always rely on there being weekly meetings, and you can always go and meet people that you know. I have never heard of anything similar anywhere else. It's really great. I love the openness. I love how much effort has been put into making this a really inclusive space that welcomes newcomers, that helps out people, that creates a community, and brings a lot of new knowledge and new, interesting stuff.
+[*pauses*] It's a ... hmm.
 
-I totally admire all the organizers that put a lot of effort into this. I believe it has already led to so many really cool things, so much good organizing. For me now it feels a little like home, my community, people I feel close with and share values. I'm not saying that everybody within the community is always like that, but with a close circle like Technologists for Democracy, I think we and a lot of other people are like home.
+It's a community of very welcoming people of diverse experiences and interests that, in most cases, really have civics in its core. To me, it provides safety with regularity. You can always rely on there being weekly meetings, and you can always go and meet people that you know. I have never heard of anything similar anywhere else. It's really great. I love the openness. I love how much effort has been put into making this a really inclusive space that welcomes newcomers, that helps out people, that creates a community, and brings a lot of new knowledge and new, interesting stuff. I totally admire all the organizers that put a lot of effort into this. I believe it has already led to so many really cool things, so much good organizing.
+
+For me now it feels a little like home, my community, people I feel close with and share values. I'm not saying that everybody within the community is always like that, but with a close circle like Technologists for Democracy, I think we and a lot of other people are like home.
 
 I don't always come but I'm always excited to go. Sometimes, I'm really tired and don't want to go because it takes a long time to get there \[*laughs*] but I always feel better after these meetings. It's very energizing.
 
@@ -246,3 +248,5 @@ The regularity is just amazing. The fact that this has kept on like that. You fe
 [^1]: Pronounced like yit-ka, or if you’re familiar with the [IPA](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet), /ˈjɪt.ka/
 
 [^2]: We’ve since found out that they’ve now stopped performing facial detection!
+
+[^3]: A new act, [Bill C-36](https://www.canada.ca/en/innovation-science-economic-development/news/2026/06/government-of-canada-introduces-legislation-to-protect-canadians-privacy-in-the-digital-age.html), was introduced this summer to overhaul outdated privacy legislation in Canada, which includes folding the current Office of the Privacy Commissioner into a new Digital Safety and Data Protection Commission of Canada. Unfortunately, it also means removing the arms-length independence of the privacy commissioner. For an overview, I recommend reading [Michael Geist's reaction post](https://www.michaelgeist.ca/2026/06/billc36/).
