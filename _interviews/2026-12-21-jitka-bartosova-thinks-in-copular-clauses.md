@@ -2,7 +2,7 @@
 title: Jitka Bartošová thinks in copular clauses
 subtitle: "Civic Tech Interviews #4"
 link_preview: A conversation with Jitka, a linguist and independent researcher from the Czech Republic who wants to make the world a better place.
-post_date:
+post_date: 2026-12-21
 modified_date:
 tags:
   - civic-tech
@@ -11,8 +11,10 @@ tags:
 audio_file:
 audio_description:
 comments: true
-hidden: true
+hidden: false
 comment_hints:
+previous_page: /interviews/sebastian-ruan-wants-to-fix-democracy/
+next_page:
 ---
 For the last post of 2026, I’m sharing a conversation I had in October with Jitka,[^1] a linguist and independent researcher from the Czech Republic. We’ve become friends through a shared sense that we can make the world a better place, and from presenting similar topics at the Fabric unconference last year (which I almost didn’t attend due to a bike accident, but that’s a story for another time).
 

@@ -13,6 +13,7 @@ hidden: false
 audio_file:
 audio_description:
 previous_page: /interviews/shasha-nakhai-picked-a-side/
+next_page: /interviews/jitka-bartosova-thinks-in-copular-clauses/
 ---
 Seb is a good friend and fellow regular at [Civic Tech Toronto](https://civictech.ca/). I owe him a lot for referring me to my last job at the quantum lab. He was the first I approached for this interview series.
 
