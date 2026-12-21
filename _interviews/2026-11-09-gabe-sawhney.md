@@ -12,7 +12,7 @@ comments: true
 hidden: false
 next_page: /interviews/shasha-nakhai-picked-a-side/
 ---
-Gabe is one of the co-founders of [Civic Tech Toronto](https://civictech.ca/). Despite his stony exterior, he conceals a kindness and thoughtfulness that is reflected in the community he has helped to create. In the basement of [1RG](https://1rg.space/) on a sunny day in mid-October, I asked Gabe some questions about CTTO and how it has thrived for so long.
+Gabe is one of the co-founders of [Civic Tech Toronto](https://civictech.ca/). Despite his stony exterior, he conceals a kindness and thoughtfulness that is reflected in the community he has helped to create. In the basement of [1RG](https://1rg.space/) on a sunny day in mid-October, I asked Gabe some questions about <abbr title="Civic Tech Toronto">CTTO</abbr> and how it has thrived for so long.
 
 ---
 
